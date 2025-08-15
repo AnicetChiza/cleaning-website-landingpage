@@ -1,0 +1,189 @@
+@import 'tailwindcss';
+
+/* -------------------------
+#Fonts 
+--------------------------*/
+@font-face {
+  font-family: 'NexaBold';
+  src: url('/fonts/NexaBold.otf') format('opentype'); /* attention au format, otf = opentype */
+}
+
+@font-face {
+  font-family: 'Nexa-ExtraLight';
+  src: url('/fonts/Nexa-ExtraLight.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Nexa-Heavy';
+  src: url('/fonts/Nexa-Heavy.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'NexaLight';
+  src: url('/fonts/NexaLight.otf') format('opentype');
+}
+
+/* -------------------------
+#Body 
+--------------------------*/
+body {
+    font-family: 'Nexa-ExtraLight', sans-serif;
+}
+
+/* -------------------------
+#Navbar
+--------------------------*/
+.logo{
+  font-size: 24px;
+  font-family: 'Nexa-Heavy';
+}
+
+.logo span{
+  color: #53db53;
+}
+
+/* -------------------------
+#Hero section
+--------------------------*/
+.hero-section{
+  color: #fff;
+  background-image: linear-gradient(to left, #2c343d83 0%, #3a3e43d5 100%), url("assets/images/clean.jpg");
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+.heading{
+  color: #fff;
+  background: linear-gradient(to left, #2c343db6 0%, #3a3e43d5 100%)
+}
+
+.hero-title{
+  font-family: 'Nexa-Heavy';
+  background: linear-gradient(to right, #53db53 0%, #07b47a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  line-height: 60px;
+}
+
+/* Media query */
+@media screen and (max-width: 640px){
+  .hero-title{
+    line-height: 50px;
+  }
+}
+
+/* --------------------------
+#Services
+-------------------------- */
+
+.services-images{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+}
+
+.services-images img{
+  width: 100%;
+  height: 350px;
+}
+
+.service-title{
+  font-size: 20px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-weight: 500;
+  font-family: 'Nexa-Heavy';
+}
+
+@media screen and (max-width: 840px) {
+  .services-images{
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .services-images{
+    grid-template-columns: 1fr;
+  }
+  .services-images img{
+    height: 300px;
+  }
+}
+
+
+/* --------------------- */
+.diff-title {
+  margin-bottom: 10px;
+  font-family: 'Nexa-Heavy';
+  background: linear-gradient(to right, #53db53 0%, 50%, #07b47a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* --------------------------
+#Story
+-------------------------- */
+.story-section{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.story-section img{
+  height: 400px;
+}
+
+.story-section h2{
+  font-weight: 500;
+  color: #53db53;
+  font-family: 'Nexa-Heavy';
+}
+
+@media screen and (max-width: 739px){
+  .story-section{
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+}
+
+.quote{
+  font-size: 30px;
+  font-family: 'Nexa-Heavy';
+  background-image: linear-gradient(to right, #2c343d83 0%, #3a3e43d5), url('assets/images/clean.jpg');
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-size: cover;
+}
+
+.quote p{
+  background: linear-gradient(to right, #53db53 0%, #07b47a 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+@media screen and (max-width: 530px){
+  .quote{
+    font-size: 24px;
+  }
+}
+
+/* --------------------------
+#Footer
+-------------------------- */
+footer{
+  background: linear-gradient(to right, #2c343db6 0%, #3a3e43d5 100%);
+}
+
+.footer h2{
+  font-weight: 500;
+  font-family: 'Nexa-Heavy';
+}
+
+.footer-about{
+  width: 300px;
+}
+
+@media screen and (max-width: 680px){
+  .footer-about{
+    width: 100%;
+  }
+}
